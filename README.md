@@ -9,6 +9,14 @@ Website konsep coffee shop untuk nongkrong. Menu, harga, foto suasana, akun, mem
 4. Commit changes. File index.html, style.css, app.js, features.js akan menggantikan versi lama.
 5. Tunggu GitHub Pages selesai deploy. CNAME tetap vyzetta.my.id; DNS tidak perlu diubah.
 
+## Pembaruan Urban Café
+- Visual navy–lavender, tipografi besar, dan foto asli lokal
+- Detail menu, pencarian, kategori, dan jumlah hasil
+- Keranjang bertahan saat refresh di tab yang sama
+- Pilihan suasana terhubung ke form reservasi
+- FAQ dan informasi lokasi yang transparan
+- Panduan skenario evaluasi ada di PANDUAN_UJI_UI.md
+
 ## Fitur
 - Pencarian dan filter kategori menu
 - Keranjang dengan perubahan jumlah dan perhitungan total
