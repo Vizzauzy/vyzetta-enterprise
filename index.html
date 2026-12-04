@@ -1,12 +1,425 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171b43"><title>Vyzetta Coffee & Space — Ngopi dulu. Sisanya nanti.</title><meta name="description" content="Konsep coffee shop hangat untuk ngobrol dan menikmati waktu. Jelajahi menu dan coba reservasi demo Vyzetta."><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#menu">Lewati ke menu</a>
-<div class="topline">GOOD COFFEE. BETTER COMPANY. <span>Konsep kafe · Prototype interaktif</span></div>
-<header><a class="brand" href="#">vyzetta<span>COFFEE & SPACE</span></a><nav aria-label="Navigasi utama"><a href="#menu">Menu</a><a href="#space">Cari spot</a><a href="#club">Vyzetta Club</a><a href="#visit">Info kafe</a></nav><div class="actions"><button id="login-open" class="text-btn">Masuk</button><button id="register-open" class="text-btn">Daftar</button><button id="cart-open" class="dark">Keranjang <span id="cart-count">0</span></button></div></header>
-<main><section class="hero"><div class="hero-copy"><div class="eyebrow">COFFEE & SPACE / MADE FOR YOUR EVERYDAY</div><h1>Ngopi dulu.<br><em>Sisanya<br>nanti.</em><span class="hero-star" aria-hidden="true">✺</span></h1><p>Obrolan random, tugas numpuk, atau sekadar pengen keluar rumah. Selalu ada alasan buat duduk sebentar.</p><div class="hero-buttons"><a class="dark" href="#menu">Cari minumanmu</a><a class="outline" href="#space">Temukan spot</a></div><div class="hero-foot"><span>GOOD SIPS.<br>GREAT COMPANY.</span><small>Kopi, cerita, dan waktu<br>yang nggak perlu diburu.</small></div></div><div class="hero-image"><img src="assets/coffee/table.jpg" alt="Dua kopi latte dan croissant di meja kayu" fetchpriority="high"><div class="photo-label">THE VYZETTA MOOD<span>take your time.</span></div><div class="round-stamp">NO RUSH.<br>JUST US.</div><div class="mini-photo"><img src="assets/coffee/space.jpg" alt="Sudut kafe dengan tanaman dan meja kayu"><span>YOUR NEXT HAPPY PLACE</span></div></div><div class="hero-caption">Foto referensi suasana · Prototype Vyzetta Coffee & Space</div></section><div class="ribbon" aria-label="Kopi, ruang, dan cerita"><span>COFFEE FIRST</span><b aria-hidden="true">✺</b><span>STAY FOR THE STORIES</span><b aria-hidden="true">✺</b><span>MAKE ROOM FOR GOOD TIMES</span></div>
-<section class="menu section" id="menu"><div class="section-heading"><div><div class="eyebrow">THE GOOD STUFF</div><h2>Mood kamu,<br><em>menu kita.</em></h2></div><p>Kopi favorit, pilihan non-coffee, dan camilan<br>untuk dinikmati sendiri atau ramai-ramai.<br><small>Menu, harga, dan foto referensi untuk prototype.</small></p></div><div class="menu-tools"><div class="filters" aria-label="Kategori menu"><button class="selected" data-filter="all">Semua menu</button><button data-filter="coffee">Coffee</button><button data-filter="non">Non-coffee</button><button data-filter="bites">Bites & sharing</button></div><label class="search">⌕ <input id="search" placeholder="Cari menu..." aria-label="Cari menu"></label></div><p id="menu-count" class="menu-count" role="status"></p><div id="menu-grid" class="menu-grid"></div><p id="empty" hidden>Belum ada menu yang cocok. Coba kata kunci lainnya.</p></section>
-<section class="space section" id="space"><div class="space-photo"><img id="spot-image" src="assets/coffee/space.jpg" alt="Foto referensi sudut kafe dengan tanaman dan meja kayu" loading="lazy"><span class="space-overlay">Your kind<br>of <em>corner.</em></span><small>FOTO REFERENSI · KONSEP RUANG</small></div><div class="space-copy"><div class="eyebrow">COME AS YOU ARE</div><h2>Cari spot.<br><em>Bawa cerita.</em></h2><p>Lagi ingin ngobrol ramai atau menikmati waktu sendiri? Pilih suasana yang paling kamu cari.</p><div class="spot-tabs" role="group" aria-label="Pilih suasana"><button data-spot="ngobrol" class="selected" aria-pressed="true">Ngobrol</button><button data-spot="nugas" aria-pressed="false">Nugas</button><button data-spot="santai" aria-pressed="false">Me time</button></div><div id="spot-description" aria-live="polite"><h3>Cerita nggak harus buru-buru.</h3><p>Konsep meja bersama untuk ngobrol, berbagi camilan, dan ketemu teman.</p><span class="spot-chip">Bareng teman</span><span class="spot-chip">Sharing bites</span></div><button class="dark reserve-open">Coba reservasi spot</button><p class="fine">Konsep ruang untuk uji prototype. Fasilitas dan ketersediaan belum dikonfirmasi.</p></div></section>
-<section class="club section" id="club"><div><div class="eyebrow">YOUR LITTLE COFFEE CIRCLE</div><h2>Your coffee.<br><em>Your perks.</em></h2><p>Gabung Vyzetta Club. Coba benefit member dan lihat langsung potongannya di keranjang.</p><span id="member-status" class="member-pill">Belum masuk</span></div><div class="tiers"><article><span>THE FIRST SIP</span><h3>Starter</h3><strong>Gratis</strong><p>Profil demo & akses menu.</p><button data-tier="Starter" class="outline">Pilih Starter</button></article><article class="featured"><span>YOUR REGULAR SPOT</span><h3>Plus</h3><strong>Diskon 3%</strong><p>Maksimal Rp10.000 per pesanan.</p><button data-tier="Plus" class="dark">Coba Plus</button></article><article><span>A LITTLE MORE LOVE</span><h3>Elite</h3><strong>Diskon 5%</strong><p>Maksimal Rp20.000 per pesanan.</p><button data-tier="Elite" class="outline">Coba Elite</button></article></div><small class="club-note">Semua tier gratis dalam demo. Tidak ada tagihan atau langganan otomatis.</small></section>
-<section class="visit section" id="visit"><div><div class="eyebrow">BEFORE YOU DROP BY</div><h2>Ketemu di<br><em>Vyzetta?</em></h2><p>Kenali dulu tempatnya, baru rencanakan waktumu.</p><button class="dark reserve-open">Coba reservasi meja</button></div><div class="visit-info"><article><span>Lokasi</span><h3>Alamat segera hadir.</h3><p>Lokasi fisik belum diumumkan pada prototype ini.</p></article><article><span>Jam operasional</span><h3>Masih disiapkan.</h3><p>Pilihan jam di reservasi hanya untuk simulasi.</p></article><article><span>Reservasi</span><h3>Coba alurnya dulu.</h3><p>Tanpa pembayaran. Tidak mengirim pesanan ke kafe.</p></article></div></section><section class="faq section"><div><div class="eyebrow">A FEW THINGS TO KNOW</div><h2>Biar nggak<br><em>penasaran.</em></h2></div><div><details><summary>Bisa lihat menu tanpa daftar?</summary><p>Bisa. Kamu dapat mencari menu, melihat harga, dan mencoba keranjang tanpa akun. Akun demo dipakai untuk mencoba benefit membership.</p></details><details><summary>Ada pilihan selain kopi?</summary><p>Ada matcha dan cokelat. Pilih kategori Non-coffee di menu untuk melihat pilihannya.</p></details><details><summary>Bagaimana diskon membership dihitung?</summary><p>Plus mendapat diskon 3% dengan batas Rp10.000. Elite mendapat 5% dengan batas Rp20.000 per pesanan simulasi. Total potongan tampil di keranjang.</p></details><details><summary>Apakah pesanan dan reservasi ini sungguhan?</summary><p>Belum. Ini prototype untuk evaluasi pengalaman pengguna. Tidak ada pembayaran atau reservasi meja sungguhan.</p></details></div></section></main>
-<footer><a class="brand" href="#">vyzetta<span>COFFEE & SPACE</span></a><p>A place to pause, a space to belong.</p><span>© 2026 Vyzetta · Prototype</span></footer>
-<dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="Tutup">×</button><div id="detail-content"></div></dialog><dialog id="cart" aria-label="Keranjang pesanan"><button class="close" aria-label="Tutup">×</button><div class="eyebrow">A LITTLE SOMETHING FOR YOU</div><h2>Pesananmu.</h2><div id="cart-items"></div><div id="cart-summary"></div><button id="checkout" class="dark full">Buat pesanan demo</button><p class="fine">Simulasi saja. Pesanan tidak dikirim ke kafe dan tidak ditagihkan.</p><div id="order-result" role="status"></div></dialog>
-<dialog id="reservation" aria-label="Reservasi meja demo"><button class="close" aria-label="Tutup">×</button><div class="eyebrow">MAKE ROOM FOR A GOOD TIME</div><h2>Simpan waktu<br>untuk <em>bertemu.</em></h2><p class="fine">Form demo. Ketersediaan meja belum terhubung dengan kafe.</p><form id="reservation-form"><label>Nama panggilan<input id="guest" required minlength="2" maxlength="40" placeholder="Nama kamu"></label><div class="fields"><label>Tanggal<input id="date" type="date" required></label><label>Waktu simulasi<select id="time" required><option value="">Pilih jam</option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option><option>18:00</option><option>20:00</option></select></label></div><label>Jumlah tamu<select id="guests"><option value="2">2 orang</option><option value="1">1 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option><option value="6">6 orang</option></select></label><label>Pilihan suasana<select id="reserve-spot"><option value="ngobrol">Ngobrol bareng</option><option value="nugas">Nugas</option><option value="santai">Me time</option></select></label><label>Catatan (opsional)<textarea id="notes" maxlength="200" placeholder="Misalnya: ingin meja untuk ngobrol bersama"></textarea></label><p id="reservation-error" role="alert"></p><button class="dark full">Simpan reservasi demo</button></form><div id="reservation-result" role="status"></div></dialog>
-<dialog id="auth"><button class="close" aria-label="Tutup">×</button><div class="eyebrow">WELCOME TO VYZETTA</div><h2 id="auth-title">Masuk ke akunmu.</h2><div class="auth-tabs"><button id="tab-login" class="selected">Masuk</button><button id="tab-register">Daftar</button></div><p class="demo">Akun demo hanya disimpan di browser ini. Gunakan email dan kata sandi contoh.</p><form id="auth-form"><label id="name-label">Nama tampilan<input id="auth-name" maxlength="30" minlength="2" autocomplete="nickname" placeholder="Nama panggilan"></label><label>Email demo<input id="auth-email" type="email" required autocomplete="username" placeholder="kopi@example.com"></label><label>Kata sandi demo<input id="auth-password" type="password" required minlength="8" autocomplete="current-password" placeholder="Minimal 8 karakter"></label><label id="confirm-label">Ulangi kata sandi<input id="auth-confirm" type="password" minlength="8" autocomplete="new-password" placeholder="Ulangi kata sandi demo"></label><p id="auth-error" role="alert"></p><button id="auth-submit" class="primary full" type="submit">Masuk</button></form></dialog><dialog id="profile"><button class="close" aria-label="Tutup">×</button><div class="eyebrow">YOUR VYZETTA ACCOUNT</div><h2 id="profile-name"></h2><p id="profile-email"></p><div class="profile-tier"><span>Membership</span><strong id="profile-tier"></strong></div><p class="demo">Profil dan pesanan demo disimpan di browser ini. Ini bukan autentikasi produksi.</p><button id="manage-member" class="primary full">Kelola membership</button><button id="logout" class="secondary">Keluar</button></dialog><div id="toast" role="status" hidden></div><script src="app.js"></script><script src="features.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171b43">
+  <title>Vyzetta Coffee & Space — Ngopi dulu. Sisanya nanti.</title>
+  <meta name="description" content="Konsep coffee shop hangat untuk ngobrol dan menikmati waktu. Jelajahi menu dan coba reservasi demo Vyzetta.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#menu">Lewati ke menu</a>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="topline">
+    <span>GOOD COFFEE. BETTER COMPANY.</span>
+    <span class="topline-right">Konsep kafe · Prototype interaktif</span>
+  </div>
+
+  <!-- ===== NAVBAR (Starbucks-style) ===== -->
+  <header id="main-header">
+    <div class="header-inner">
+      <a class="brand" href="#">
+        <span class="brand-icon">☕</span>
+        <div class="brand-text">
+          <strong>VYZETTA</strong>
+          <span>COFFEE & SPACE</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" aria-label="Navigasi utama">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#space" class="nav-link">Cari Spot</a>
+        <a href="#club" class="nav-link">Vyzetta Club</a>
+        <a href="#visit" class="nav-link">Info Kafe</a>
+      </nav>
+
+      <div class="actions">
+        <button id="login-open" class="nav-action-btn" aria-label="Masuk">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Masuk</span>
+        </button>
+        <button id="register-open" class="nav-action-btn register-btn" aria-label="Daftar">
+          <span>Daftar</span>
+        </button>
+        <button id="cart-open" class="cart-btn" aria-label="Keranjang">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+
+        <!-- Hamburger mobile -->
+        <button id="hamburger" class="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu overlay -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <nav class="mobile-nav">
+        <a href="#menu" class="mobile-link">Menu</a>
+        <a href="#space" class="mobile-link">Cari Spot</a>
+        <a href="#club" class="mobile-link">Vyzetta Club</a>
+        <a href="#visit" class="mobile-link">Info Kafe</a>
+      </nav>
+      <div class="mobile-actions">
+        <button id="mobile-login" class="mobile-auth-btn">Masuk</button>
+        <button id="mobile-register" class="mobile-auth-btn outline">Daftar</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">COFFEE & SPACE / MADE FOR YOUR EVERYDAY</div>
+        <h1>Ngopi dulu.<br><em>Sisanya<br>nanti.</em><span class="hero-star" aria-hidden="true">✺</span></h1>
+        <p>Obrolan random, tugas numpuk, atau sekadar pengen keluar rumah. Selalu ada alasan buat duduk sebentar.</p>
+        <div class="hero-buttons">
+          <a class="btn-primary" href="#menu">Cari minumanmu</a>
+          <a class="btn-outline" href="#space">Temukan spot</a>
+        </div>
+        <div class="hero-foot">
+          <span>GOOD SIPS.<br>GREAT COMPANY.</span>
+          <small>Kopi, cerita, dan waktu<br>yang nggak perlu diburu.</small>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/coffee/table.jpg" alt="Dua kopi latte dan croissant di meja kayu" fetchpriority="high">
+        <div class="photo-label">THE VYZETTA MOOD<span>take your time.</span></div>
+        <div class="round-stamp">NO RUSH.<br>JUST US.</div>
+        <div class="mini-photo">
+          <img src="assets/coffee/space.jpg" alt="Sudut kafe dengan tanaman dan meja kayu">
+          <span>YOUR NEXT HAPPY PLACE</span>
+        </div>
+      </div>
+      <div class="hero-caption">Foto referensi suasana · Prototype Vyzetta Coffee & Space</div>
+    </section>
+
+    <!-- ===== RIBBON ===== -->
+    <div class="ribbon" aria-label="Kopi, ruang, dan cerita">
+      <span>COFFEE FIRST</span>
+      <b aria-hidden="true">✺</b>
+      <span>STAY FOR THE STORIES</span>
+      <b aria-hidden="true">✺</b>
+      <span>MAKE ROOM FOR GOOD TIMES</span>
+    </div>
+
+    <!-- ===== MENU ===== -->
+    <section class="menu section" id="menu">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE GOOD STUFF</div>
+          <h2>Mood kamu,<br><em>menu kita.</em></h2>
+        </div>
+        <p>Kopi favorit, pilihan non-coffee, dan camilan<br>untuk dinikmati sendiri atau ramai-ramai.<br><small>Menu, harga, dan foto referensi untuk prototype.</small></p>
+      </div>
+      <div class="menu-tools">
+        <div class="filters" aria-label="Kategori menu">
+          <button class="selected" data-filter="all" aria-pressed="true">Semua menu</button>
+          <button data-filter="coffee" aria-pressed="false">Coffee</button>
+          <button data-filter="non" aria-pressed="false">Non-coffee</button>
+          <button data-filter="bites" aria-pressed="false">Bites & sharing</button>
+        </div>
+        <label class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="search" placeholder="Cari menu..." aria-label="Cari menu">
+        </label>
+      </div>
+      <p id="menu-count" class="menu-count" role="status"></p>
+      <div id="menu-grid" class="menu-grid"></div>
+      <p id="empty" hidden>Belum ada menu yang cocok. Coba kata kunci lainnya.</p>
+    </section>
+
+    <!-- ===== ULASAN / REVIEWS ===== -->
+    <section class="reviews section" id="reviews">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">CERITA MEREKA</div>
+          <h2>Ulasan<br><em>pelanggan.</em></h2>
+        </div>
+        <p>Dengarkan langsung dari mereka yang sudah mampir.<br><small>Data ulasan untuk demo prototype.</small></p>
+      </div>
+
+      <div class="reviews-summary">
+        <div class="reviews-score">
+          <span class="big-score" id="avg-score">4.7</span>
+          <div class="stars-display" id="avg-stars" aria-label="Rating 4.7 dari 5">★★★★★</div>
+          <span class="total-reviews" id="total-reviews">24 ulasan</span>
+        </div>
+        <div class="rating-bars" id="rating-bars">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <div class="reviews-list" id="reviews-list">
+        <!-- filled by JS -->
+      </div>
+
+      <div class="write-review-box">
+        <h3>Tulis ulasan kamu</h3>
+        <p class="fine">Ulasan demo — tidak disimpan secara permanen.</p>
+        <form id="review-form">
+          <div class="review-stars-input">
+            <label>Rating</label>
+            <div class="star-picker" id="star-picker" role="radiogroup" aria-label="Pilih rating">
+              <button type="button" class="star-btn" data-star="1" aria-label="1 bintang">★</button>
+              <button type="button" class="star-btn" data-star="2" aria-label="2 bintang">★</button>
+              <button type="button" class="star-btn" data-star="3" aria-label="3 bintang">★</button>
+              <button type="button" class="star-btn" data-star="4" aria-label="4 bintang">★</button>
+              <button type="button" class="star-btn" data-star="5" aria-label="5 bintang">★</button>
+            </div>
+          </div>
+          <label>Menu favorit
+            <select id="review-menu">
+              <option value="">Pilih menu...</option>
+            </select>
+          </label>
+          <label>Ulasan kamu
+            <textarea id="review-text" placeholder="Ceritakan pengalamanmu..." maxlength="300" required minlength="10"></textarea>
+          </label>
+          <p id="review-error" role="alert"></p>
+          <button type="submit" class="btn-primary full">Kirim ulasan demo</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== SPACE ===== -->
+    <section class="space section" id="space">
+      <div class="space-photo">
+        <img id="spot-image" src="assets/coffee/space.jpg" alt="Foto referensi sudut kafe dengan tanaman dan meja kayu" loading="lazy">
+        <span class="space-overlay">Your kind<br>of <em>corner.</em></span>
+        <small>FOTO REFERENSI · KONSEP RUANG</small>
+      </div>
+      <div class="space-copy">
+        <div class="eyebrow">COME AS YOU ARE</div>
+        <h2>Cari spot.<br><em>Bawa cerita.</em></h2>
+        <p>Lagi ingin ngobrol ramai atau menikmati waktu sendiri? Pilih suasana yang paling kamu cari.</p>
+        <div class="spot-tabs" role="group" aria-label="Pilih suasana">
+          <button data-spot="ngobrol" class="selected" aria-pressed="true">Ngobrol</button>
+          <button data-spot="nugas" aria-pressed="false">Nugas</button>
+          <button data-spot="santai" aria-pressed="false">Me time</button>
+        </div>
+        <div id="spot-description" aria-live="polite">
+          <h3>Cerita nggak harus buru-buru.</h3>
+          <p>Konsep meja bersama untuk ngobrol, berbagi camilan, dan ketemu teman.</p>
+          <span class="spot-chip">Bareng teman</span>
+          <span class="spot-chip">Sharing bites</span>
+        </div>
+        <button class="btn-primary reserve-open">Coba reservasi spot</button>
+        <p class="fine">Konsep ruang untuk uji prototype. Fasilitas dan ketersediaan belum dikonfirmasi.</p>
+      </div>
+    </section>
+
+    <!-- ===== CLUB ===== -->
+    <section class="club section" id="club">
+      <div>
+        <div class="eyebrow">YOUR LITTLE COFFEE CIRCLE</div>
+        <h2>Your coffee.<br><em>Your perks.</em></h2>
+        <p>Gabung Vyzetta Club. Coba benefit member dan lihat langsung potongannya di keranjang.</p>
+        <span id="member-status" class="member-pill">Belum masuk</span>
+      </div>
+      <div class="tiers">
+        <article>
+          <span>THE FIRST SIP</span>
+          <h3>Starter</h3>
+          <strong>Gratis</strong>
+          <p>Profil demo & akses menu.</p>
+          <button data-tier="Starter" class="btn-outline">Pilih Starter</button>
+        </article>
+        <article class="featured">
+          <span>YOUR REGULAR SPOT</span>
+          <h3>Plus</h3>
+          <strong>Diskon 3%</strong>
+          <p>Maksimal Rp10.000 per pesanan.</p>
+          <button data-tier="Plus" class="btn-primary">Coba Plus</button>
+        </article>
+        <article>
+          <span>A LITTLE MORE LOVE</span>
+          <h3>Elite</h3>
+          <strong>Diskon 5%</strong>
+          <p>Maksimal Rp20.000 per pesanan.</p>
+          <button data-tier="Elite" class="btn-outline">Coba Elite</button>
+        </article>
+      </div>
+      <small class="club-note">Semua tier gratis dalam demo. Tidak ada tagihan atau langganan otomatis.</small>
+    </section>
+
+    <!-- ===== VISIT ===== -->
+    <section class="visit section" id="visit">
+      <div>
+        <div class="eyebrow">BEFORE YOU DROP BY</div>
+        <h2>Ketemu di<br><em>Vyzetta?</em></h2>
+        <p>Kenali dulu tempatnya, baru rencanakan waktumu.</p>
+        <button class="btn-primary reserve-open">Coba reservasi meja</button>
+      </div>
+      <div class="visit-info">
+        <article>
+          <span>Lokasi</span>
+          <h3>Alamat segera hadir.</h3>
+          <p>Lokasi fisik belum diumumkan pada prototype ini.</p>
+        </article>
+        <article>
+          <span>Jam operasional</span>
+          <h3>Masih disiapkan.</h3>
+          <p>Pilihan jam di reservasi hanya untuk simulasi.</p>
+        </article>
+        <article>
+          <span>Reservasi</span>
+          <h3>Coba alurnya dulu.</h3>
+          <p>Tanpa pembayaran. Tidak mengirim pesanan ke kafe.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq section">
+      <div>
+        <div class="eyebrow">A FEW THINGS TO KNOW</div>
+        <h2>Biar nggak<br><em>penasaran.</em></h2>
+      </div>
+      <div>
+        <details>
+          <summary>Bisa lihat menu tanpa daftar?</summary>
+          <p>Bisa. Kamu dapat mencari menu, melihat harga, dan mencoba keranjang tanpa akun. Akun demo dipakai untuk mencoba benefit membership.</p>
+        </details>
+        <details>
+          <summary>Ada pilihan selain kopi?</summary>
+          <p>Ada matcha dan cokelat. Pilih kategori Non-coffee di menu untuk melihat pilihannya.</p>
+        </details>
+        <details>
+          <summary>Bagaimana diskon membership dihitung?</summary>
+          <p>Plus mendapat diskon 3% dengan batas Rp10.000. Elite mendapat 5% dengan batas Rp20.000 per pesanan simulasi. Total potongan tampil di keranjang.</p>
+        </details>
+        <details>
+          <summary>Apakah pesanan dan reservasi ini sungguhan?</summary>
+          <p>Belum. Ini prototype untuk evaluasi pengalaman pengguna. Tidak ada pembayaran atau reservasi meja sungguhan.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#">
+          <span class="brand-icon">☕</span>
+          <div class="brand-text">
+            <strong>VYZETTA</strong>
+            <span>COFFEE & SPACE</span>
+          </div>
+        </a>
+        <p class="footer-tagline">A place to pause, a space to belong.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Jelajahi</h4>
+          <a href="#menu">Menu</a>
+          <a href="#space">Cari Spot</a>
+          <a href="#reviews">Ulasan</a>
+        </div>
+        <div class="footer-col">
+          <h4>Lainnya</h4>
+          <a href="#club">Vyzetta Club</a>
+          <a href="#visit">Info Kafe</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vyzetta · Prototype</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== DIALOGS ===== -->
+  <dialog id="detail" aria-labelledby="detail-title">
+    <button class="close" aria-label="Tutup">×</button>
+    <div id="detail-content"></div>
+  </dialog>
+
+  <dialog id="cart" aria-label="Keranjang pesanan">
+    <button class="close" aria-label="Tutup">×</button>
+    <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+    <h2>Pesananmu.</h2>
+    <div id="cart-items"></div>
+    <div id="cart-summary"></div>
+    <button id="checkout" class="btn-primary full">Buat pesanan demo</button>
+    <p class="fine">Simulasi saja. Pesanan tidak dikirim ke kafe dan tidak ditagihkan.</p>
+    <div id="order-result" role="status"></div>
+  </dialog>
+
+  <dialog id="reservation" aria-label="Reservasi meja demo">
+    <button class="close" aria-label="Tutup">×</button>
+    <div class="eyebrow">MAKE ROOM FOR A GOOD TIME</div>
+    <h2>Simpan waktu<br>untuk <em>bertemu.</em></h2>
+    <p class="fine">Form demo. Ketersediaan meja belum terhubung dengan kafe.</p>
+    <form id="reservation-form">
+      <label>Nama panggilan<input id="guest" required minlength="2" maxlength="40" placeholder="Nama kamu"></label>
+      <div class="fields">
+        <label>Tanggal<input id="date" type="date" required></label>
+        <label>Waktu simulasi
+          <select id="time" required>
+            <option value="">Pilih jam</option>
+            <option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option><option>18:00</option><option>20:00</option>
+          </select>
+        </label>
+      </div>
+      <label>Jumlah tamu
+        <select id="guests">
+          <option value="2">2 orang</option><option value="1">1 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option><option value="6">6 orang</option>
+        </select>
+      </label>
+      <label>Pilihan suasana
+        <select id="reserve-spot">
+          <option value="ngobrol">Ngobrol bareng</option><option value="nugas">Nugas</option><option value="santai">Me time</option>
+        </select>
+      </label>
+      <label>Catatan (opsional)<textarea id="notes" maxlength="200" placeholder="Misalnya: ingin meja untuk ngobrol bersama"></textarea></label>
+      <p id="reservation-error" role="alert"></p>
+      <button class="btn-primary full">Simpan reservasi demo</button>
+    </form>
+    <div id="reservation-result" role="status"></div>
+  </dialog>
+
+  <dialog id="auth">
+    <button class="close" aria-label="Tutup">×</button>
+    <div class="eyebrow">WELCOME TO VYZETTA</div>
+    <h2 id="auth-title">Masuk ke akunmu.</h2>
+    <div class="auth-tabs">
+      <button id="tab-login" class="selected">Masuk</button>
+      <button id="tab-register">Daftar</button>
+    </div>
+    <p class="demo">Akun demo hanya disimpan di browser ini. Gunakan email dan kata sandi contoh.</p>
+    <form id="auth-form">
+      <label id="name-label">Nama tampilan<input id="auth-name" maxlength="30" minlength="2" autocomplete="nickname" placeholder="Nama panggilan"></label>
+      <label>Email demo<input id="auth-email" type="email" required autocomplete="username" placeholder="kopi@example.com"></label>
+      <label>Kata sandi demo<input id="auth-password" type="password" required minlength="8" autocomplete="current-password" placeholder="Minimal 8 karakter"></label>
+      <label id="confirm-label">Ulangi kata sandi<input id="auth-confirm" type="password" minlength="8" autocomplete="new-password" placeholder="Ulangi kata sandi demo"></label>
+      <p id="auth-error" role="alert"></p>
+      <button id="auth-submit" class="btn-primary full" type="submit">Masuk</button>
+    </form>
+  </dialog>
+
+  <dialog id="profile">
+    <button class="close" aria-label="Tutup">×</button>
+    <div class="eyebrow">YOUR VYZETTA ACCOUNT</div>
+    <h2 id="profile-name"></h2>
+    <p id="profile-email"></p>
+    <div class="profile-tier">
+      <span>Membership</span>
+      <strong id="profile-tier"></strong>
+    </div>
+    <p class="demo">Profil dan pesanan demo disimpan di browser ini. Ini bukan autentikasi produksi.</p>
+    <button id="manage-member" class="btn-primary full">Kelola membership</button>
+    <button id="logout" class="secondary">Keluar</button>
+  </dialog>
+
+  <div id="toast" role="status" hidden></div>
+
+  <script src="app.js"></script>
+  <script src="features.js"></script>
+  <script src="reviews.js"></script>
+</body>
+</html>
